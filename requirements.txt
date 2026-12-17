@@ -1,0 +1,8 @@
+pymongo
+python-dotenv
+fastapi
+uvicorn
+streamlit 
+folium
+streamlit-folium
+requests
